@@ -1,0 +1,8 @@
+Leader: n3
+PUT: Result(ok=True, value=None, found=None, error=None)
+GET: Result(ok=True, value='hello', found=True, error=None)
+Leader after crash: n2
+Recovered GET: Result(ok=True, value='hello', found=True, error=None)
+All nodes caught up at index: 5
+DELETE: Result(ok=True, value=None, found=True, error=None)
+GET after DELETE: Result(ok=True, value=None, found=False, error=None)

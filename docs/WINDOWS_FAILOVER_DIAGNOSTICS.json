@@ -1,0 +1,55 @@
+{
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "sqlite": "3.42.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "results": [
+    {
+      "trial": 1,
+      "nodes": 3,
+      "kill_ms": 19.327799993334338,
+      "healthy_leader_observed_ms": 421.05639999499545,
+      "all_status_leader_observed_ms": 2488.8126000005286,
+      "cached_client_read_ms": 1111.13179998938,
+      "dead_status_probe": {
+        "ms": 1208.660800009966,
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "trial": 2,
+      "nodes": 3,
+      "kill_ms": 11.444700008723885,
+      "healthy_leader_observed_ms": 524.88819998689,
+      "all_status_leader_observed_ms": 2456.2612999870908,
+      "cached_client_read_ms": 1072.752899985062,
+      "dead_status_probe": {
+        "ms": 1181.2671000079717,
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "trial": 1,
+      "nodes": 5,
+      "kill_ms": 22.24459999706596,
+      "healthy_leader_observed_ms": 530.068799998844,
+      "all_status_leader_observed_ms": 2447.305600013351,
+      "cached_client_read_ms": 2118.2022000139114,
+      "dead_status_probe": {
+        "ms": 1178.8925000000745,
+        "error": "TimeoutError"
+      }
+    },
+    {
+      "trial": 2,
+      "nodes": 5,
+      "kill_ms": 9.918900002958253,
+      "healthy_leader_observed_ms": 469.4591000152286,
+      "all_status_leader_observed_ms": 2448.094499995932,
+      "cached_client_read_ms": 1114.8881000117399,
+      "dead_status_probe": {
+        "ms": 1178.1585999997333,
+        "error": "TimeoutError"
+      }
+    }
+  ]
+}

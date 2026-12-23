@@ -1,0 +1,240 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_count": 9,
+  "sample_per_workload": 100,
+  "concurrent_clients": 8,
+  "repeats_per_size": 2,
+  "client_process_cpu_seconds": 8.032004745,
+  "notes": "Local TCP, SQLite WAL FULL, 40ms heartbeat, 350\u2013700ms election, 64-character writes. GETs logged. Replication completion is polled via status at 50ms cadence; startup includes process creation; failover includes kill/wait and status polling. Resource samples are point-in-time; killed leader's resource totals excluded. Percentiles use nearest rank; results are not laptop or production estimates.",
+  "results": [
+    {
+      "trial": 1,
+      "nodes": 3,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 39.91495779000559,
+        "p50_ms": 43.695957000011276,
+        "p95_ms": 52.39000400001714,
+        "p99_ms": 57.8375090000236
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 38.19966048000026,
+        "p50_ms": 43.452377000051,
+        "p95_ms": 53.011495000021114,
+        "p99_ms": 66.05242199998429
+      },
+      "sequential_write_ops_sec": 25.053264624781658,
+      "sequential_read_ops_sec": 26.178243142332587,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 22.05183695999949,
+        "p50_ms": 19.47807900000953,
+        "p95_ms": 32.544892999965214,
+        "p99_ms": 33.47132400000419
+      },
+      "concurrent_write_ops_sec": 344.39696530483116,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 93.74170385000014,
+        "p50_ms": 93.03915200001711,
+        "p95_ms": 113.96502099995587,
+        "p99_ms": 115.98814899997478
+      },
+      "startup_to_leader_ms": 776.3616809999689,
+      "crash_to_new_leader_ms": 434.2789340000195,
+      "crash_to_successful_read_ms": 608.5660260000054,
+      "new_leader": "n3",
+      "resources": {
+        "n1": {
+          "rss_kib": 21064,
+          "user_plus_system_cpu_seconds": 0.32
+        },
+        "n2": {
+          "rss_kib": 21232,
+          "user_plus_system_cpu_seconds": 1.12
+        },
+        "n3": {
+          "rss_kib": 21272,
+          "user_plus_system_cpu_seconds": 1.17
+        }
+      }
+    },
+    {
+      "trial": 1,
+      "nodes": 5,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 47.33548870000277,
+        "p50_ms": 44.10774199999423,
+        "p95_ms": 97.45083999996496,
+        "p99_ms": 123.41337000003705
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 40.14643822999972,
+        "p50_ms": 43.98027100000945,
+        "p95_ms": 52.78952000003301,
+        "p99_ms": 79.88511799999287
+      },
+      "sequential_write_ops_sec": 21.125798580800147,
+      "sequential_read_ops_sec": 24.908809948991756,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 38.35180205999848,
+        "p50_ms": 40.81648400000404,
+        "p95_ms": 61.76993899998706,
+        "p99_ms": 62.573536999991575
+      },
+      "concurrent_write_ops_sec": 196.42370534695786,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 91.76804254999524,
+        "p50_ms": 91.08452899999975,
+        "p95_ms": 107.71736700002066,
+        "p99_ms": 156.00514699997348
+      },
+      "startup_to_leader_ms": 844.0217770000231,
+      "crash_to_new_leader_ms": 559.3508910000082,
+      "crash_to_successful_read_ms": 692.6024660000394,
+      "new_leader": "n3",
+      "resources": {
+        "n1": {
+          "rss_kib": 21244,
+          "user_plus_system_cpu_seconds": 1.53
+        },
+        "n2": {
+          "rss_kib": 21068,
+          "user_plus_system_cpu_seconds": 0.34
+        },
+        "n3": {
+          "rss_kib": 21284,
+          "user_plus_system_cpu_seconds": 1.35
+        },
+        "n4": {
+          "rss_kib": 21256,
+          "user_plus_system_cpu_seconds": 1.36
+        },
+        "n5": {
+          "rss_kib": 21236,
+          "user_plus_system_cpu_seconds": 1.44
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "nodes": 3,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 52.25266709999801,
+        "p50_ms": 46.348394999995435,
+        "p95_ms": 81.35411399996428,
+        "p99_ms": 106.88146600000437
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 55.85164362000057,
+        "p50_ms": 43.74216299999034,
+        "p95_ms": 142.8385080000112,
+        "p99_ms": 197.18532800004596
+      },
+      "sequential_write_ops_sec": 19.137779093385994,
+      "sequential_read_ops_sec": 17.904576037255566,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 40.628858100000684,
+        "p50_ms": 43.82759499998201,
+        "p95_ms": 59.699500000022,
+        "p99_ms": 64.10612199999832
+      },
+      "concurrent_write_ops_sec": 179.6258441446917,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 201.499072499999,
+        "p50_ms": 142.49156600004653,
+        "p95_ms": 360.5458760000033,
+        "p99_ms": 602.1005819999914
+      },
+      "startup_to_leader_ms": 766.8025019999618,
+      "crash_to_new_leader_ms": 820.2882629999522,
+      "crash_to_successful_read_ms": 1016.8144069999698,
+      "new_leader": "n1",
+      "resources": {
+        "n1": {
+          "rss_kib": 21288,
+          "user_plus_system_cpu_seconds": 4.89
+        },
+        "n2": {
+          "rss_kib": 21068,
+          "user_plus_system_cpu_seconds": 2.1
+        },
+        "n3": {
+          "rss_kib": 21236,
+          "user_plus_system_cpu_seconds": 4.44
+        }
+      }
+    },
+    {
+      "trial": 2,
+      "nodes": 5,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 51.09869640999932,
+        "p50_ms": 44.549407000033625,
+        "p95_ms": 120.93365800001266,
+        "p99_ms": 150.165066999989
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 48.44046871999808,
+        "p50_ms": 46.07430200002227,
+        "p95_ms": 74.37958399998479,
+        "p99_ms": 99.57900399996333
+      },
+      "sequential_write_ops_sec": 19.569970865329424,
+      "sequential_read_ops_sec": 20.64389603206217,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 46.89300663999916,
+        "p50_ms": 47.31958200000008,
+        "p95_ms": 70.5317879999825,
+        "p99_ms": 71.14225699996268
+      },
+      "concurrent_write_ops_sec": 161.01726923577667,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 116.46790894999981,
+        "p50_ms": 99.37210499998628,
+        "p95_ms": 140.77176300003202,
+        "p99_ms": 340.6196839999893
+      },
+      "startup_to_leader_ms": 1890.1481120000199,
+      "crash_to_new_leader_ms": 407.58061299999326,
+      "crash_to_successful_read_ms": 533.7386929999752,
+      "new_leader": "n4",
+      "resources": {
+        "n1": {
+          "rss_kib": 21248,
+          "user_plus_system_cpu_seconds": 3.78
+        },
+        "n2": {
+          "rss_kib": 21252,
+          "user_plus_system_cpu_seconds": 3.81
+        },
+        "n3": {
+          "rss_kib": 21064,
+          "user_plus_system_cpu_seconds": 0.35
+        },
+        "n4": {
+          "rss_kib": 21284,
+          "user_plus_system_cpu_seconds": 3.92
+        },
+        "n5": {
+          "rss_kib": 21240,
+          "user_plus_system_cpu_seconds": 4.17
+        }
+      }
+    }
+  ]
+}

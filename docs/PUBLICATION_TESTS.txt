@@ -1,0 +1,52 @@
+test_duplicate_votes_cannot_create_five_node_majority (tests.test_adversarial.FaultRegressionTests.test_duplicate_votes_cannot_create_five_node_majority) ... ok
+test_interrupted_transaction_rolls_back (tests.test_adversarial.FaultRegressionTests.test_interrupted_transaction_rolls_back) ... ok
+test_mixed_random_fault_schedule_preserves_invariants (tests.test_adversarial.FaultRegressionTests.test_mixed_random_fault_schedule_preserves_invariants) ... ok
+test_old_votes_cannot_elect_new_term (tests.test_adversarial.FaultRegressionTests.test_old_votes_cannot_elect_new_term) ... ok
+test_duplicate_fields_and_missing_frame_rejected (tests.test_adversarial.ProtocolTests.test_duplicate_fields_and_missing_frame_rejected) ... ok
+test_invalid_config (tests.test_adversarial.ProtocolTests.test_invalid_config) ... ok
+test_unicode_round_trip (tests.test_adversarial.ProtocolTests.test_unicode_round_trip) ... ok
+test_cli_end_to_end_and_fault_control_disabled (tests.test_cli.CLIIntegrationTests.test_cli_end_to_end_and_fault_control_disabled) ... ok
+test_conflicting_uncommitted_suffix_replaced (tests.test_core.CoreTests.test_conflicting_uncommitted_suffix_replaced) ... ok
+test_current_term_rule (tests.test_core.CoreTests.test_current_term_rule) ... ok
+test_empty_and_delayed_appends_do_not_truncate (tests.test_core.CoreTests.test_empty_and_delayed_appends_do_not_truncate) ... ok
+test_heartbeat_checks_previous_entry (tests.test_core.CoreTests.test_heartbeat_checks_previous_entry) ... ok
+test_higher_response_steps_down (tests.test_core.CoreTests.test_higher_response_steps_down) ... ok
+test_majority_and_duplicate_votes (tests.test_core.CoreTests.test_majority_and_duplicate_votes) ... ok
+test_stale_vote_and_log_freshness (tests.test_core.CoreTests.test_stale_vote_and_log_freshness) ... ok
+test_vote_once_per_term_and_restart (tests.test_core.CoreTests.test_vote_once_per_term_and_restart) ... ok
+test_replay_and_single_owner (tests.test_core.DurableTests.test_replay_and_single_owner) ... ok
+test_state_machine_dedup (tests.test_core.DurableTests.test_state_machine_dedup) ... ok
+test_five_nodes_loss_and_recovery (tests.test_core.SimulationTests.test_five_nodes_loss_and_recovery) ... ok
+test_partition_and_repair (tests.test_core.SimulationTests.test_partition_and_repair) ... ok
+test_seeded_drop_duplicate_reorder (tests.test_core.SimulationTests.test_seeded_drop_duplicate_reorder) ... ok
+test_delete_found_observation_constrains_order (tests.test_linearizability.OracleTests.test_delete_found_observation_constrains_order) ... ok
+test_empty_history (tests.test_linearizability.OracleTests.test_empty_history) ... ok
+test_impossible_completed_read (tests.test_linearizability.OracleTests.test_impossible_completed_read) ... ok
+test_overlapping_read_before_put_is_possible (tests.test_linearizability.OracleTests.test_overlapping_read_before_put_is_possible) ... ok
+test_concurrent_completed_histories_across_leader_change (tests.test_linearizability.RealHistoryTests.test_concurrent_completed_histories_across_leader_change) ... Executing <Task pending name='Task-28' coro=<RealHistoryTests.test_concurrent_completed_histories_across_leader_change() running at <PROJECT>\tests\test_linearizability.py:32> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at <PYTHON>\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at <PYTHON>\Lib\asyncio\base_events.py:180] created at <PYTHON>\Lib\asyncio\runners.py:100> took 0.110 seconds
+ok
+test_ack_survives_immediate_leader_crash_and_id_conflict (tests.test_process.MultiProcessTests.test_ack_survives_immediate_leader_crash_and_id_conflict) ... Executing <Task finished name='Task-63' coro=<MultiProcessTests.test_ack_survives_immediate_leader_crash_and_id_conflict() done, defined at <PROJECT>\tests\test_process.py:108> result=None created at <PYTHON>\Lib\asyncio\runners.py:100> took 0.109 seconds
+ok
+test_five_nodes_concurrent_clients_and_loss_of_majority (tests.test_process.MultiProcessTests.test_five_nodes_concurrent_clients_and_loss_of_majority) ... ok
+test_nested_json_does_not_stop_nodes (tests.test_process.MultiProcessTests.test_nested_json_does_not_stop_nodes) ... ok
+test_partition_minority_cannot_read_or_write (tests.test_process.MultiProcessTests.test_partition_minority_cannot_read_or_write) ... ok
+test_three_nodes_failover_dedup_and_restart (tests.test_process.MultiProcessTests.test_three_nodes_failover_dedup_and_restart) ... Executing <Task pending name='Task-184' coro=<MultiProcessTests.test_three_nodes_failover_dedup_and_restart() running at <PROJECT>\tests\test_process.py:67> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at <PYTHON>\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at <PYTHON>\Lib\asyncio\base_events.py:180] created at <PYTHON>\Lib\asyncio\runners.py:100> took 0.141 seconds
+ok
+test_five_node_repeated_failover (tests.test_stress.RepeatedFailoverTests.test_five_node_repeated_failover) ... Executing <Task pending name='Task-222' coro=<RepeatedFailoverTests.test_five_node_repeated_failover() running at <PROJECT>\tests\test_stress.py:58> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at <PYTHON>\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at <PYTHON>\Lib\asyncio\base_events.py:180] created at <PYTHON>\Lib\asyncio\runners.py:100> took 0.172 seconds
+Executing <Task pending name='Task-222' coro=<RepeatedFailoverTests.test_five_node_repeated_failover() running at <PROJECT>\tests\test_stress.py:58> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at <PYTHON>\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at <PYTHON>\Lib\asyncio\base_events.py:180] created at <PYTHON>\Lib\asyncio\runners.py:100> took 0.141 seconds
+Executing <Task finished name='Task-222' coro=<RepeatedFailoverTests.test_five_node_repeated_failover() done, defined at <PROJECT>\tests\test_stress.py:57> result=None created at <PYTHON>\Lib\asyncio\runners.py:100> took 0.156 seconds
+ok
+test_three_node_repeated_failover (tests.test_stress.RepeatedFailoverTests.test_three_node_repeated_failover) ... Executing <Task pending name='Task-417' coro=<RepeatedFailoverTests.test_three_node_repeated_failover() running at <PROJECT>\tests\test_stress.py:55> wait_for=<_GatheringFuture pending cb=[Task.task_wakeup()] created at <PYTHON>\Lib\asyncio\tasks.py:702> cb=[_run_until_complete_cb() at <PYTHON>\Lib\asyncio\base_events.py:180] created at <PYTHON>\Lib\asyncio\runners.py:100> took 0.187 seconds
+ok
+test_append_response_must_match_exact_request_range (tests.test_wire.WireTests.test_append_response_must_match_exact_request_range) ... ok
+test_deeply_nested_json_rejected (tests.test_wire.WireTests.test_deeply_nested_json_rejected) ... ok
+test_fingerprint_is_order_invariant_and_detects_misconfiguration (tests.test_wire.WireTests.test_fingerprint_is_order_invariant_and_detects_misconfiguration) ... ok
+test_maximum_batch_uses_bounded_frame (tests.test_wire.WireTests.test_maximum_batch_uses_bounded_frame) ... ok
+test_nonfinite_json_rejected (tests.test_wire.WireTests.test_nonfinite_json_rejected) ... ok
+test_peer_identity_and_configuration_fencing (tests.test_wire.WireTests.test_peer_identity_and_configuration_fencing) ... ok
+test_storage_invalid_suffix_is_atomic (tests.test_wire.WireTests.test_storage_invalid_suffix_is_atomic) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 75.503s
+
+OK

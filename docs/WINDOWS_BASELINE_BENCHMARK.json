@@ -1,0 +1,172 @@
+{
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 12,
+  "sample_per_workload": 100,
+  "concurrent_clients": 8,
+  "repeats_per_size": 2,
+  "client_process_cpu_seconds": 3.28125,
+  "notes": "Local TCP, SQLite WAL FULL, 40ms heartbeat, 350\u2013700ms election, 64-character writes. GETs logged. Replication completion is polled via status at 50ms cadence; startup includes process creation; failover includes kill/wait and status polling. Resource samples are point-in-time; killed leader's resource totals excluded. Percentiles use nearest rank; results are not laptop or production estimates.",
+  "results": [
+    {
+      "trial": 1,
+      "nodes": 3,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 42.184884998132475,
+        "p50_ms": 43.67169999750331,
+        "p95_ms": 65.69729998591356,
+        "p99_ms": 69.11750001017936
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 46.18353700003354,
+        "p50_ms": 44.912699988344684,
+        "p95_ms": 67.16010000673123,
+        "p99_ms": 76.82780001778156
+      },
+      "sequential_write_ops_sec": 23.705173074295924,
+      "sequential_read_ops_sec": 21.652737424577804,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 50.740264002233744,
+        "p50_ms": 51.40540000866167,
+        "p95_ms": 67.13020001188852,
+        "p99_ms": 68.0317000078503
+      },
+      "concurrent_write_ops_sec": 150.09516033328808,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 120.56113999715308,
+        "p50_ms": 113.61460000625812,
+        "p95_ms": 150.74250000179745,
+        "p99_ms": 188.88619999052025
+      },
+      "startup_to_leader_ms": 1308.7527999887243,
+      "crash_to_new_leader_ms": 2453.195100009907,
+      "crash_to_successful_read_ms": 3572.613399999682,
+      "new_leader": "n3",
+      "resources": {}
+    },
+    {
+      "trial": 1,
+      "nodes": 5,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 42.18466299818829,
+        "p50_ms": 42.155300005106255,
+        "p95_ms": 63.54750000173226,
+        "p99_ms": 64.36199997551739
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 44.03512800083263,
+        "p50_ms": 44.64080001343973,
+        "p95_ms": 65.00219998997636,
+        "p99_ms": 69.63539999560453
+      },
+      "sequential_write_ops_sec": 23.70529782454223,
+      "sequential_read_ops_sec": 22.709142573199554,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 49.737570001452696,
+        "p50_ms": 47.33599998871796,
+        "p95_ms": 61.11480001709424,
+        "p99_ms": 61.90100000821985
+      },
+      "concurrent_write_ops_sec": 151.78233441732908,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 120.75706499890657,
+        "p50_ms": 121.96709998534061,
+        "p95_ms": 140.52849999279715,
+        "p99_ms": 142.52640001359396
+      },
+      "startup_to_leader_ms": 1318.1040000054054,
+      "crash_to_new_leader_ms": 2448.6685000010766,
+      "crash_to_successful_read_ms": 3520.994000020437,
+      "new_leader": "n1",
+      "resources": {}
+    },
+    {
+      "trial": 2,
+      "nodes": 3,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 47.185908000392374,
+        "p50_ms": 46.36990002472885,
+        "p95_ms": 64.2531999910716,
+        "p99_ms": 67.7099000022281
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 39.87524199998006,
+        "p50_ms": 41.94280001684092,
+        "p95_ms": 62.40930000785738,
+        "p99_ms": 64.5496999786701
+      },
+      "sequential_write_ops_sec": 21.192767976228932,
+      "sequential_read_ops_sec": 25.078217707130154,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 44.96376499970211,
+        "p50_ms": 45.625099999597296,
+        "p95_ms": 67.91239997255616,
+        "p99_ms": 69.69169998774305
+      },
+      "concurrent_write_ops_sec": 167.57590560557853,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 118.7890850007534,
+        "p50_ms": 120.12430001050234,
+        "p95_ms": 129.76250000065193,
+        "p99_ms": 131.59089998225681
+      },
+      "startup_to_leader_ms": 1281.3881000038236,
+      "crash_to_new_leader_ms": 2463.2449000200722,
+      "crash_to_successful_read_ms": 4568.623200000729,
+      "new_leader": "n3",
+      "resources": {}
+    },
+    {
+      "trial": 2,
+      "nodes": 5,
+      "serial_write": {
+        "count": 100,
+        "mean_ms": 47.49317799927667,
+        "p50_ms": 46.41469998750836,
+        "p95_ms": 65.08780000149272,
+        "p99_ms": 67.30890000471845
+      },
+      "serial_read": {
+        "count": 100,
+        "mean_ms": 45.87075899908086,
+        "p50_ms": 46.24550000880845,
+        "p95_ms": 55.06819998845458,
+        "p99_ms": 67.39030001335777
+      },
+      "sequential_write_ops_sec": 21.055655614691236,
+      "sequential_read_ops_sec": 21.80038049991799,
+      "concurrent_write": {
+        "count": 100,
+        "mean_ms": 49.84450800024206,
+        "p50_ms": 48.38780002319254,
+        "p95_ms": 64.26809998811223,
+        "p99_ms": 65.44739997480065
+      },
+      "concurrent_write_ops_sec": 153.85410691992533,
+      "all_nodes_commit_observed": {
+        "count": 20,
+        "mean_ms": 123.04257999930996,
+        "p50_ms": 118.92730000545271,
+        "p95_ms": 144.1882000071928,
+        "p99_ms": 146.18239999981597
+      },
+      "startup_to_leader_ms": 1329.278899997007,
+      "crash_to_new_leader_ms": 2456.4309999987017,
+      "crash_to_successful_read_ms": 3565.7483000250068,
+      "new_leader": "n5",
+      "resources": {}
+    }
+  ]
+}
